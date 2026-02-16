@@ -1,0 +1,16 @@
+{
+    "appId": "com.fcode.electron-starter",
+    "files": ["dist-electron", "dist-react"],
+    "icon": "./logo.png",
+    "mac": {
+        "target": "dmg"
+    },
+    "linux": {
+        "target": "AppImage",
+        "category": "Development"
+    },
+    "win": {
+        "target": ["portable", "msi"]
+    }
+    
+}
